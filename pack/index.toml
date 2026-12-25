@@ -1,8 +1,53 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/axiom.pw.toml"
+hash = "4e10601e169e8923eeb691a5b0866f8e4c4dd32db3a9b5e7e66f4c10ee221f81"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
+hash = "8857e40b3f148fb4c34c4e8a2de379a0e4f8ad3534c36bc1be55f9e44e412bcf"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "4f2705fdcfb53a7806460fe039edc225da5bb8da3ec4adda88affcf444467ea5"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "dc68feb44f32df35706ff7e7487e10b770a6ff443c3a080ad57e09b12c18df58"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "8f987ccceaf7223c7ca777a9237f6d844ef64e6f2cb78594df84d039f5ff7fba"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "b5873015de0c8e6a27986daccc12012fde04de23747b8a218b5840e391d23c35"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "fe910d1d8b8c1d08dce1626b834bb6ba2a0da305f1886600bda370766ff0a7c1"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "2bb83b7904826c0d4ab7ec55a2e35c2e2fde99e75f80382a6d9be417e2986a7d"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "75c48f7d0bb5ce9e30d853388794e4c2fbba0a086eadba1253f115c09bfc633f"
+metafile = true
+
+[[files]]
+file = "mods/gamma-utils.pw.toml"
+hash = "fb6444451c07d87c844a5053a1a3316e792f83c38b4357ef19d6bca1187cc2b5"
 metafile = true
 
 [[files]]
@@ -36,6 +81,41 @@ hash = "e31243d9d5cf8b92f73a045815fe6f91296913ceeb25ecc9c3f54bc68571bb17"
 metafile = true
 
 [[files]]
+file = "mods/minihud.pw.toml"
+hash = "a34044f5b17fe53576fb07ace90202574e084ce94fc9c746302c322b9aa1cc18"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "dc2c7a869e9a367a65992fe3f74b71bcc14c4f0662ba9ea82f49d4aeaccc6a62"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "aea4ec2fa5ad6cd7c8eab4332a157d5a0fa79d3eba93029f5b4467081e4a1b76"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "0abb8c8473454e20a68bfa5ebec5d2f40794327e857991fbc6c15f6daeada948"
+metafile = true
+
+[[files]]
+file = "mods/simple-shulker-preview.pw.toml"
+hash = "a508f23baa652d638ac70c5ae88c8bddc91a4576145d76010b2eaab73a146d2b"
+metafile = true
+
+[[files]]
+file = "mods/simple_autoclicker.pw.toml"
+hash = "1f1daa65d1eff7b5c653fb2d40e537ad67347f021a4de07aeb977e8ca90569c5"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "758da7a0e4b4932f9932f93c8863226a099587bda806bc7fda29ef7296fadbfa"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "bb4973c272697eed8d5d556420659b04c4f9c146c16b19c6162269e45c78f652"
 metafile = true
@@ -53,4 +133,14 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "30e730838b32fc73ecb19c38bc31099616f79dcc54afa51714991b2d1ac6e0f3"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "46a72f70c335a6b6f3cd168fb3bcfe3017d08bf83f18fa96768536e454440897"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "5ce3012d78f052ff71216ebfc84eb29f2c15fb11fc782112b112df6dd608cb19"
 metafile = true

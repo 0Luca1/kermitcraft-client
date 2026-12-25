@@ -1,0 +1,19 @@
+name = "Axiom (singleplayer only)"
+filename = "Axiom-6.2.0-for-MC26.3.jar"
+side = "client"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/N6n5dqoA/versions/6TeiqRRk/Axiom-6.2.0-for-MC26.3.jar"
+hash-format = "sha512"
+hash = "80403ccf3eda655ba2caf8ac810534b799f449fade37e8de34b6fecf889c62841b5c0212c0329433f63d966310066079b0c4f482011e3c7ee39605da45caf88e"
+
+[update]
+[update.modrinth]
+mod-id = "N6n5dqoA"
+version = "6TeiqRRk"
+
+[option]
+optional = true
+default = false
+description = "A building and world editing tool. It does not work on our servers."

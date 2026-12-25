@@ -1,0 +1,19 @@
+name = "Simple AutoClicker"
+filename = "simple-autoclicker26-x-26.3-1.0.9.jar"
+side = "client"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/VEu8fsJz/versions/q72B3KHv/simple-autoclicker26-x-26.3-1.0.9.jar"
+hash-format = "sha512"
+hash = "1653258ac6561678e75a50242e24ec3a3e80c7a8d69c90cb6e3e4ad71a8a4f6f465fa79fc601a51b5d67d9ba1038000253232bde565ede0c7d9c8127ac4044a1"
+
+[update]
+[update.modrinth]
+mod-id = "VEu8fsJz"
+version = "q72B3KHv"
+
+[option]
+optional = true
+default = false
+description = "Clicks for you at a set interval."
