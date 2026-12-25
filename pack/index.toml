@@ -52,7 +52,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "ca13bbd7b500be6c3dbcfa8f4438d2962804895036f1b4dee7c014042a4e71a4"
+hash = "321ba4f7f82b2c462371e6e0cd65e2f06e8c21ce70f43e52d4e58a12dfff8bd7"
 metafile = true
 
 [[files]]
@@ -146,6 +146,11 @@ hash = "5ce3012d78f052ff71216ebfc84eb29f2c15fb11fc782112b112df6dd608cb19"
 metafile = true
 
 [[files]]
+file = "shaderpacks/bliss-shader.pw.toml"
+hash = "5eaf6e7c537cf69990b8b5456b8730951b7f6ac4faf06d60b3e5442922bb587b"
+metafile = true
+
+[[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
 hash = "3baf3b06db05b3745ec85bf731e4eb0045e78259ef10d18ced886043d11cddd7"
 metafile = true
@@ -163,4 +168,14 @@ metafile = true
 [[files]]
 file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
 hash = "e5721220dbfa31adc51030ae30e6a9afd0b13a3989e161c944b009564cc14503"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "fa2d7408844e25da21092952492e67ebc06dc50794ac3dbb85598db188eac681"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "0b1fb0fafe10491f0963c2f5f3d6446fc24dc635c7a09aa18b30af2056443473"
 metafile = true

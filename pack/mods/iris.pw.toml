@@ -16,4 +16,4 @@ version = "vTN4NRGW"
 [option]
 optional = true
 default = false
-description = "Shader support, with four shader packs. They are off at first: the K key turns them on."
+description = "Shader support, with seven shader packs. They are off at first: the K key turns them on."

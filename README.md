@@ -8,4 +8,5 @@ Everything beside `pack/` never reaches a player's game folder.
 
 The shader packs, unchanged and off by default: [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined)
 and [Unbound](https://modrinth.com/shader/complementary-unbound), [BSL](https://modrinth.com/shader/bsl-shaders),
-[MakeUp - Ultra Fast](https://modrinth.com/shader/makeup-ultra-fast-shaders).
+[MakeUp - Ultra Fast](https://modrinth.com/shader/makeup-ultra-fast-shaders), [Bliss](https://modrinth.com/shader/bliss-shader),
+[Photon](https://modrinth.com/shader/photon-shader), [Solas](https://modrinth.com/shader/solas-shader).
