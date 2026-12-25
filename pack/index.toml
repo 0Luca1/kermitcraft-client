@@ -52,7 +52,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "8550eb6a800b8b4311122afb0a5997ccfb83c9a46654db578140ad2bb5f8095b"
+hash = "ca13bbd7b500be6c3dbcfa8f4438d2962804895036f1b4dee7c014042a4e71a4"
 metafile = true
 
 [[files]]
@@ -143,4 +143,24 @@ metafile = true
 [[files]]
 file = "mods/zoomify.pw.toml"
 hash = "5ce3012d78f052ff71216ebfc84eb29f2c15fb11fc782112b112df6dd608cb19"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "3baf3b06db05b3745ec85bf731e4eb0045e78259ef10d18ced886043d11cddd7"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "3ad0894e417dd45e6fdb5774b7dddffe7145bb1c55f077e7bc15e5581ec94306"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "b53e6726a1993bf73a7d64d74256b07138e397c141d3184662330a0897a9d547"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "e5721220dbfa31adc51030ae30e6a9afd0b13a3989e161c944b009564cc14503"
 metafile = true
