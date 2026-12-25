@@ -1,0 +1,56 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "fe910d1d8b8c1d08dce1626b834bb6ba2a0da305f1886600bda370766ff0a7c1"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "8550eb6a800b8b4311122afb0a5997ccfb83c9a46654db578140ad2bb5f8095b"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "9d4f8202ea8ccbb3e7d6b8e5f93e1c03231f59aa1b8e9eb644f2aa6abae2ddd1"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "052d8050966e3b099bf4206eadc072b0c70e649c37f9d18394d29a07d0f273eb"
+metafile = true
+
+[[files]]
+file = "mods/litematica.pw.toml"
+hash = "f1180a2adcd668049445405fb89320b886ae3f700dcdd0400b72722f09ad5c08"
+metafile = true
+
+[[files]]
+file = "mods/lod-server-support.pw.toml"
+hash = "cc2a8b31180562a98be47b8cc1552412affecce0244b129906503faadeccfa59"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "e31243d9d5cf8b92f73a045815fe6f91296913ceeb25ecc9c3f54bc68571bb17"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "bb4973c272697eed8d5d556420659b04c4f9c146c16b19c6162269e45c78f652"
+metafile = true
+
+[[files]]
+file = "mods/voxy.pw.toml"
+hash = "25548bf1b3394845eeb5d73312179b0dce42eceb4842d8cded411aad3f2a18a4"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "cb4b36ac39892c77eb832fdc98a96d96914940406df4d1d9a5964b59f6bed7c8"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "30e730838b32fc73ecb19c38bc31099616f79dcc54afa51714991b2d1ac6e0f3"
+metafile = true
