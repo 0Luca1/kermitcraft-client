@@ -4,11 +4,6 @@ side = "client"
 pin = true
 
 [download]
-url = "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip"
+url = "https://github.com/X0nk/Bliss-Shader/archive/5cb4b4ea8c1693dc6a0cb567c248d4e2fd36dbb1.zip"
 hash-format = "sha512"
-hash = "dafc60be4980ec40f40edc0f2625cb0976f3c9ce5ed86383146a120480826bb1de70ef5e38b7f1437294ed4d38c6ef3c82ebef0ae4e00b8cee165788c9c18280"
-
-[update]
-[update.modrinth]
-mod-id = "ZvMtQlho"
-version = "kC2Y8q1P"
+hash = "152cabeff382833933037479ce3629f7b0738e4f9a0a923e9e1d081aa99a28b151e5ba3e650a436243de8342f5eab718b7e032efd395a482c9ec36616df27eb5"

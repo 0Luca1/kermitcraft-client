@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/bliss-shader.pw.toml"
-hash = "5eaf6e7c537cf69990b8b5456b8730951b7f6ac4faf06d60b3e5442922bb587b"
+hash = "1b2e44e8b2da2513ee55b0d08ed5243fa3ebb333c2cb33235d6d139b31d0d361"
 metafile = true
 
 [[files]]
