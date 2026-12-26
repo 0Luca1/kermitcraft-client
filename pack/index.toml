@@ -6,6 +6,21 @@ hash = "4e10601e169e8923eeb691a5b0866f8e4c4dd32db3a9b5e7e66f4c10ee221f81"
 metafile = true
 
 [[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "e2903c8487c7bd0f4347c65dbe868cf8c18adf33be33ed14119effc23171bbb8"
+metafile = true
+
+[[files]]
+file = "mods/carpet.pw.toml"
+hash = "fdb042f06bef6e12d68d7270825d4cc2ac0ac848633543f99a93ac608b6891fb"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "e4954ab4efbbe8202d0b9b3cc2bdaf2614a202e911af555056ce2f05bc2efa09"
+metafile = true
+
+[[files]]
 file = "mods/clientsort.pw.toml"
 hash = "8857e40b3f148fb4c34c4e8a2de379a0e4f8ad3534c36bc1be55f9e44e412bcf"
 metafile = true
@@ -26,6 +41,11 @@ hash = "5ee08cd92cf50d1804b72315ece4b9d8200067940e8f5b6a3ad1bab5054559a4"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "f5dbfc152f76a3559805fd682ef3335020b7a17d2f7dbe6c201b4713c0acbf02"
+metafile = true
+
+[[files]]
 file = "mods/entitytexturefeatures.pw.toml"
 hash = "b5873015de0c8e6a27986daccc12012fde04de23747b8a218b5840e391d23c35"
 metafile = true
@@ -41,6 +61,11 @@ hash = "2bb83b7904826c0d4ab7ec55a2e35c2e2fde99e75f80382a6d9be417e2986a7d"
 metafile = true
 
 [[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "3063ac35fe31272014ed78f56481a2cafda33c2eb1e2bae89925dea4fe24c429"
+metafile = true
+
+[[files]]
 file = "mods/freecam.pw.toml"
 hash = "52af43bda710f520b0a41e662e2b3d96fbc2208a392ba3932b3330ad40e8471b"
 metafile = true
@@ -48,6 +73,11 @@ metafile = true
 [[files]]
 file = "mods/gamma-utils.pw.toml"
 hash = "fb6444451c07d87c844a5053a1a3316e792f83c38b4357ef19d6bca1187cc2b5"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "8ce3862386c8b5adc084e0bb3292120d6ee5aa046ed8d47f8323497846355faf"
 metafile = true
 
 [[files]]
@@ -71,6 +101,11 @@ hash = "f1180a2adcd668049445405fb89320b886ae3f700dcdd0400b72722f09ad5c08"
 metafile = true
 
 [[files]]
+file = "mods/lithium.pw.toml"
+hash = "7e358c5b0fc6a76fd46e5967f5937fb09504e13d083742e68747f81b416737ee"
+metafile = true
+
+[[files]]
 file = "mods/lod-server-support.pw.toml"
 hash = "72c3e9959c284507f2f2ebe21bffe55fb029535e8a8b86ea36495365bf9cbb28"
 metafile = true
@@ -88,6 +123,11 @@ metafile = true
 [[files]]
 file = "mods/modmenu.pw.toml"
 hash = "8ae0a166d338d8fcd3e26c1fe22a8c3f9e8c2f16e05e7c49a39c2eab148f65cd"
+metafile = true
+
+[[files]]
+file = "mods/morechathistory.pw.toml"
+hash = "4d40a7cd457c5584a3b683c446ea012edb71a93fd56bcf618e77b4239859c23e"
 metafile = true
 
 [[files]]
@@ -121,13 +161,23 @@ hash = "bb4973c272697eed8d5d556420659b04c4f9c146c16b19c6162269e45c78f652"
 metafile = true
 
 [[files]]
+file = "mods/tweakeroo.pw.toml"
+hash = "e788373b8bdf766f59524ed009ae28de759cc015a23d3ff191fd1947d8b306a9"
+metafile = true
+
+[[files]]
 file = "mods/voxy.pw.toml"
 hash = "b16679e7379becf6d876802d45694f8146708958268a1b060c865bcb6c1ee49c"
 metafile = true
 
 [[files]]
+file = "mods/worldedit-cui.pw.toml"
+hash = "7837545cef39b153d32c02c5e0d03f4982e0710412127c4d5d6b53e97ab68631"
+metafile = true
+
+[[files]]
 file = "mods/worldedit.pw.toml"
-hash = "ac293b267d549309e2a5e3c3a124b8623896f169d9422079bd2d8f8e015023ed"
+hash = "b1bacb1a96f34829e8ff9e7900c6d2eaa3e38cd436ee4d401cccb97d288f8e90"
 metafile = true
 
 [[files]]

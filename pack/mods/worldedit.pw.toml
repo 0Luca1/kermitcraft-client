@@ -15,5 +15,5 @@ version = "ByRNkO83"
 
 [option]
 optional = true
-default = false
+default = true
 description = "Selects, copies, fills and replaces large volumes with commands. On creative the server has it, so there you need nothing."
