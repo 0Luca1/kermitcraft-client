@@ -12,3 +12,8 @@ hash = "2e7331e62eb6658268ae92dc42de8b469f50dd6c6a9d2546a6f649bae97c2cdfd8d4c156
 [update.modrinth]
 mod-id = "nvQzSEkH"
 version = "71CTWqdE"
+
+[option]
+optional = true
+default = true
+description = "Names the block or creature you look at, with details such as progress and contents."

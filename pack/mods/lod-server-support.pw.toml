@@ -16,4 +16,4 @@ version = "AHsw7gbk"
 [option]
 optional = true
 default = false
-description = "Gets the distant terrain from our server. Tick both or neither: without Voxy it still downloads it for Xaero's World Map."
+description = "Gets the distant terrain from our server. Tick it together with Voxy; alone it downloads the same for Xaero's World Map only."

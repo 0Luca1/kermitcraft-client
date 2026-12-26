@@ -12,3 +12,8 @@ hash = "2ad0a5bbaaa62e684b74fc41536b424ded489db28dd47b668ad2d535e6b0a158ea70c6b5
 [update.modrinth]
 mod-id = "u6dRKJwZ"
 version = "FZo1k4Vx"
+
+[option]
+optional = true
+default = true
+description = "Every item and its recipe, beside your inventory."

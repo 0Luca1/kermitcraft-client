@@ -16,4 +16,4 @@ version = "iIrM8ZKQ"
 [option]
 optional = true
 default = false
-description = "Shows the world far beyond the view distance. Tick both or neither. The first download is about 8.6 GiB."
+description = "Shows the world far beyond the view distance. Tick it together with LOD Server Support. The first download is about 9 GB."

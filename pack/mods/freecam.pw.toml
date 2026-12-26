@@ -15,5 +15,5 @@ version = "dkiz5jB8"
 
 [option]
 optional = true
-default = false
+default = true
 description = "Moves the camera away from your player, who stays where they are."

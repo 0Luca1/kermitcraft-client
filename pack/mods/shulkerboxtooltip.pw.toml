@@ -15,5 +15,5 @@ version = "60krd8u8"
 
 [option]
 optional = true
-default = false
+default = true
 description = "Shows what is in a shulker box when you point at it in an inventory."

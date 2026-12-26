@@ -15,5 +15,5 @@ version = "te2y9qZn"
 
 [option]
 optional = true
-default = false
+default = true
 description = "More video settings: particles, animations, fog and others."

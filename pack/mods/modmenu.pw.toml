@@ -15,5 +15,5 @@ version = "l3vdx2pJ"
 
 [option]
 optional = true
-default = false
+default = true
 description = "A list of your mods in the game, and the way to most of their settings."

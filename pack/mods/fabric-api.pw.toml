@@ -1,4 +1,4 @@
-name = "Fabric API"
+name = "Fabric API (library)"
 filename = "fabric-api-0.165.0+26.3.jar"
 side = "client"
 pin = true

@@ -15,5 +15,5 @@ version = "lnMrr7fA"
 
 [option]
 optional = true
-default = false
-description = "Coordinates, light levels, spawn and structure outlines, and more on screen."
+default = true
+description = "Coordinates, light levels, spawn and structure outlines, and more on screen. H turns it on and off, H + C opens its settings."

@@ -15,5 +15,5 @@ version = "TmQ26dl5"
 
 [option]
 optional = true
-default = false
+default = true
 description = "Zooms in at the press of a key."

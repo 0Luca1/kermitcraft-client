@@ -15,5 +15,5 @@ version = "UUP6jAsn"
 
 [option]
 optional = true
-default = false
+default = true
 description = "Shows the changed mob models of resource packs that have them."

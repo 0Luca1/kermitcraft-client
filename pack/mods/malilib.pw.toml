@@ -1,4 +1,4 @@
-name = "MaLiLib"
+name = "MaLiLib (library)"
 filename = "malilib-fabric-26.3-0.30.3.jar"
 side = "client"
 pin = true

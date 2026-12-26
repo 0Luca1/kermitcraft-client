@@ -17,12 +17,12 @@ metafile = true
 
 [[files]]
 file = "mods/continuity.pw.toml"
-hash = "dc68feb44f32df35706ff7e7487e10b770a6ff443c3a080ad57e09b12c18df58"
+hash = "5dbe1c1fd9918a3fab09ec30f8e51136055316cc62077c32f6408eb8545ebb88"
 metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "8f987ccceaf7223c7ca777a9237f6d844ef64e6f2cb78594df84d039f5ff7fba"
+hash = "5ee08cd92cf50d1804b72315ece4b9d8200067940e8f5b6a3ad1bab5054559a4"
 metafile = true
 
 [[files]]
@@ -32,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "fe910d1d8b8c1d08dce1626b834bb6ba2a0da305f1886600bda370766ff0a7c1"
+hash = "f4926ac814caa6c9945ee331494f91f5b7fb1262339de9695efaf76158d6f658"
 metafile = true
 
 [[files]]
@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/freecam.pw.toml"
-hash = "75c48f7d0bb5ce9e30d853388794e4c2fbba0a086eadba1253f115c09bfc633f"
+hash = "52af43bda710f520b0a41e662e2b3d96fbc2208a392ba3932b3330ad40e8471b"
 metafile = true
 
 [[files]]
@@ -57,12 +57,12 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "9d4f8202ea8ccbb3e7d6b8e5f93e1c03231f59aa1b8e9eb644f2aa6abae2ddd1"
+hash = "60857ed77f4e222539e69764aa729aee86e3d816622e33c574a16406bbac7031"
 metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "052d8050966e3b099bf4206eadc072b0c70e649c37f9d18394d29a07d0f273eb"
+hash = "df6a81e1e1021a930d836faf0622ac896b042efda5f5b4c537a9f642113e7c1f"
 metafile = true
 
 [[files]]
@@ -72,22 +72,22 @@ metafile = true
 
 [[files]]
 file = "mods/lod-server-support.pw.toml"
-hash = "cc2a8b31180562a98be47b8cc1552412affecce0244b129906503faadeccfa59"
+hash = "72c3e9959c284507f2f2ebe21bffe55fb029535e8a8b86ea36495365bf9cbb28"
 metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "e31243d9d5cf8b92f73a045815fe6f91296913ceeb25ecc9c3f54bc68571bb17"
+hash = "95d8d7fdaa3a8704424cbd747f91a09f404b7dacebbb3f1ec0c4141e92579640"
 metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "a34044f5b17fe53576fb07ace90202574e084ce94fc9c746302c322b9aa1cc18"
+hash = "166eb50f1cd8dce2e5823d3ef71267a64c08e9662e1a2c6f462736b2017c4510"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "dc2c7a869e9a367a65992fe3f74b71bcc14c4f0662ba9ea82f49d4aeaccc6a62"
+hash = "8ae0a166d338d8fcd3e26c1fe22a8c3f9e8c2f16e05e7c49a39c2eab148f65cd"
 metafile = true
 
 [[files]]
@@ -97,12 +97,12 @@ metafile = true
 
 [[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
-hash = "0abb8c8473454e20a68bfa5ebec5d2f40794327e857991fbc6c15f6daeada948"
+hash = "7025d1935c990bda10952e6f91e5ab599d7363f97264336592bf87abef67135d"
 metafile = true
 
 [[files]]
 file = "mods/simple-shulker-preview.pw.toml"
-hash = "a508f23baa652d638ac70c5ae88c8bddc91a4576145d76010b2eaab73a146d2b"
+hash = "0ddacff55185285ac77c2a1690c369efca1db97e76ab129bcefe86b7319f4676"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "758da7a0e4b4932f9932f93c8863226a099587bda806bc7fda29ef7296fadbfa"
+hash = "d1390919501c87f11b61f1f96603e0a218f277ae8a60030b08280d234d8708fb"
 metafile = true
 
 [[files]]
@@ -122,7 +122,7 @@ metafile = true
 
 [[files]]
 file = "mods/voxy.pw.toml"
-hash = "25548bf1b3394845eeb5d73312179b0dce42eceb4842d8cded411aad3f2a18a4"
+hash = "b16679e7379becf6d876802d45694f8146708958268a1b060c865bcb6c1ee49c"
 metafile = true
 
 [[files]]
@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "5ce3012d78f052ff71216ebfc84eb29f2c15fb11fc782112b112df6dd608cb19"
+hash = "8aa019b79f2b8442e484069a4333ed59dd7962a1ad1835c21e2a3b8dde52b373"
 metafile = true
 
 [[files]]

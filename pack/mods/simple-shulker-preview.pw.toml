@@ -15,5 +15,5 @@ version = "GjXndeAt"
 
 [option]
 optional = true
-default = false
+default = true
 description = "Shows the main item of a shulker box on its icon."
