@@ -16,11 +16,6 @@ hash = "fdb042f06bef6e12d68d7270825d4cc2ac0ac848633543f99a93ac608b6891fb"
 metafile = true
 
 [[files]]
-file = "mods/chat-heads.pw.toml"
-hash = "e4954ab4efbbe8202d0b9b3cc2bdaf2614a202e911af555056ce2f05bc2efa09"
-metafile = true
-
-[[files]]
 file = "mods/clientsort.pw.toml"
 hash = "8857e40b3f148fb4c34c4e8a2de379a0e4f8ad3534c36bc1be55f9e44e412bcf"
 metafile = true
